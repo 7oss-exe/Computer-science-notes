@@ -19,4 +19,8 @@
 
 010-compilers
 
-NOTES ARE TAKEN BY HAND AND UPLOADED AS JPEG 
+NOTES ARE TAKEN BY HAND AND UPLOADED AS JPEG OR JPG 
+
+Mistakes might be there feel free to correct 
+
+Hope it helps tho ^_^
