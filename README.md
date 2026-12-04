@@ -21,6 +21,6 @@
 
 NOTES ARE TAKEN BY HAND AND UPLOADED AS JPEG OR JPG 
 
-Mistakes might be there feel free to correct 
+MISTAKE MIGHT BE THERE FEEL FREE TO CORRECT ME
 
-Hope it helps tho ^_^
+HOPE IT HELPS THO
