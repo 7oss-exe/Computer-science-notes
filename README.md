@@ -24,3 +24,7 @@ NOTES ARE TAKEN BY HAND AND UPLOADED AS JPEG OR JPG
 MISTAKE MIGHT BE THERE FEEL FREE TO CORRECT ME
 
 HOPE IT HELPS THO ^_^
+
+The structure and progression of some topics in **"How Do Computers Work?"** and **"Compilers"** are inspired by the educational videos of [@milen-patel] on YouTube (he is a really cool guy), which I use as learning references.
+
+I am not affiliated with the creator. All explanations, interpretations, and personal notes are written in my own words.
