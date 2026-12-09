@@ -34,7 +34,7 @@ The structure and progression of the following topics are inspired by educationa
 - 002-discrete-mathematics
 - 003-linear-algebra
 - 004-data-structures-algorithms
-- 005-operating-systems
+- 005-operating-systems + C
 - 006-computer-networks
 - 007-computation-and-automata-theory
 - 008-system-design
