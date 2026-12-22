@@ -7,7 +7,7 @@
 
 004-data-structures-algorithms
 
-005-operating-systems + C
+005-operating-systems + RUST
 
 006-computer-networks
 
@@ -18,6 +18,8 @@
 009-artificial-intelligence
 
 010-compilers
+
+011-Computer graphics (OpenGL)
 
 NOTES ARE TAKEN BY HAND AND UPLOADED AS JPEG OR JPG 
 
@@ -39,5 +41,6 @@ The structure and progression of the following topics are inspired by educationa
 - 007-computation-and-automata-theory
 - 008-system-design
 - 009-artificial-intelligence
+- 011-computer-graphics (openGL)
 
 I am not affiliated with freeCodeCamp. All explanations, interpretations, and personal notes are written in my own words.
